@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block title %}Home | Meu Site{% endblock %}
+{% block content %}
+  <h2>Bem-vindo(a)!</h2>
+  <p>Exemplo com rotas, templates e CSS estático.</p>
+  <div class="cartao centralizado">
+    <h3>Rotas disponíveis</h3>
+    <ul>
+      <li><code>/</code> — Home</li>
+      <li><code>/sobre/</code> — Sobre</li>
+      <li><code>/contato/</code> — Contato</li>
+    </ul>
+    <a class="botao" href="{% url 'sobre' %}">Ir para Sobre</a>
+  </div>
+{% endblock %}

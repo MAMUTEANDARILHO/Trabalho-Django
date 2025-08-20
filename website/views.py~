@@ -1,0 +1,11 @@
+# website/views.py
+from django.shortcuts import render
+
+def home(request):
+    return render(request, 'website/home.html', {'body_class': 'home'})
+
+def sobre(request):
+    return render(request, 'website/sobre.html', {'body_class': 'sobre'})
+
+def contato(request):
+    return render(request, 'website/contato.html', {'body_class': 'contato'})

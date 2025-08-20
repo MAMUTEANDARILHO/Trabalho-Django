@@ -1,0 +1,88 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height: 1.5; }
+
+/* cada página com fundo diferente */
+body.home   { background: #f7fafc; }
+body.sobre  { background: #fff7e6; }
+body.contato{ background: #eef6ff; }
+
+/* topo e nav */
+.topo { padding: 16px; background: #111827; color: #fff; }
+.site-title { margin: 0 0 8px; font-size: 24px; }
+.menu a { color: #93c5fd; margin-right: 12px; text-decoration: none; font-weight: 600; }
+.menu a:hover { text-decoration: underline; }
+
+/* layout */
+.container { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+h2 { margin-top: 0; font-size: 28px; color: #111827; }
+h3 { margin: 8px 0; font-size: 20px; color: #111827; }
+p, li { color: #1f2937; }
+
+.cartao {
+  background: #fff; border: 1px solid #e5e7eb; border-radius: 12px;
+  padding: 16px; box-shadow: 0 2px 8px rgba(0,0,0,.04); margin: 16px 0;
+}
+
+.centralizado { text-align: center; }
+
+/* botões */
+a.botao {
+  display: inline-block; background: #2563eb; color: #fff;
+  padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 700; margin-top: 8px;
+}
+a.botao:hover { filter: brightness(1.1); }
+
+/* rodapé */
+.rodape { text-align: center; padding: 24px 16px; color: #6b7280; }
+
+
+.twitch{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+
+  img{
+    border-radius: 50%;
+    width: 130px;
+    height: auto;
+    transition: 60s;
+
+    &:hover{
+      transform:scale(10);
+    }
+  }
+
+  .twitch-info{
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  border: 1px solid navy;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: #1e1e1e;
+  color: white;
+
+  p{
+    color: white;
+  }
+
+  a{
+    text-decoration: none;
+    color: mediumpurple;
+    transition: .3s;
+
+    &:hover{
+      color: rebeccapurple;
+    }
+  }
+}
+
+.destaque{
+  color: mediumpurple;
+}

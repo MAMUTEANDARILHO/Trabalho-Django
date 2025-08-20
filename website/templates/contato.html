@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block title %}Contato | Meu Site{% endblock %}
+{% block content %}
+  <h2>Contato</h2>
+  <p>Fale comigo pelos canais abaixo:</p>
+  <div class="cartao">
+    <ul>
+      <li>Email: <a href="#">yanwaltrick777@outlook.com</a></li>
+      <li>LinkedIn: <a href="#" target="_blank" rel="noopener">Yan Waltrick</a></li>
+    </ul>
+    <a class="botao" href="{% url 'home' %}">Voltar à Home</a>
+  </div>
+{% endblock %}

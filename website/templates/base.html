@@ -1,0 +1,28 @@
+{% load static %}
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}Meu Site{% endblock %}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="{% static 'website/style.css' %}" rel="stylesheet">
+</head>
+<body class="{{ body_class|default:'' }}">
+  <header class="topo">
+    <h1 class="site-title">Meu Site Django</h1>
+    <nav class="menu">
+      <a href="{% url 'home' %}">Início</a>
+      <a href="{% url 'sobre' %}">Sobre</a>
+      <a href="{% url 'contato' %}">Contato</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="rodape">
+    <small>© {% now "Y" %} — Feito com Django</small>
+  </footer>
+</body>
+</html>
